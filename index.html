@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Meow</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .meow {
+      position: fixed;
+      font-size: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    function meow() {
+      const word = document.createElement("span");
+      word.className = "meow";
+      word.textContent = "meow";
+
+      word.style.left = Math.random() * 85 + "vw";
+      word.style.top = Math.random() * 90 + "vh";
+
+      document.body.appendChild(word);
+    }
+
+    meow();
+    setInterval(meow, 300);
+  </script>
+</body>
+</html>
